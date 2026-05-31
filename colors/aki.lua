@@ -1,0 +1,1 @@
+require('bugx').setup('aki')
