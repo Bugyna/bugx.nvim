@@ -1,4 +1,5 @@
 return {
+
 cake = {
 -- UI
 ui_bg = "#000000",
@@ -1836,6 +1837,75 @@ found_opt = {  }
 
 
 },
+natale_domini = {
+-- UI
+ui_bg = "#080808",
+ui_fg = "#90B080",
+insert_bg = "#A8A0A0",
+select_bg = "#130707",
+select_fg = "#90B080",
+line_numbers_fg = "#860404",
+pmenu_fg           = "#FF0000",
+pmenu_bg           = "#220000",
+status_fg           = "#FF0000",
+status_bg           = "#220000",
+info_fg   = "#50FF30",
+info_bg   = "#287f18",
+hint_fg   = "#50FF30",
+hint_bg   = "#287f18",
+pmenu_select_fg   = nil,
+pmenu_select_bg   = "#555555",
+error_fg   = nil,
+error_bg   = "#C60606",
+
+
+-- Syntax
+type_fg   = "#D08F20",
+type_bg   = nil,
+type_opt = {  },
+keywords_fg   = "#D08F20",
+keywords_bg   = nil,
+keywords_opt = {  },
+logical_keywords_fg   = "#D08F20",
+logical_keywords_bg   = nil,
+logical_keywords_opt = {  },
+functions_fg   = "#50FF90",
+functions_bg   = nil,
+functions_opt = { bold=true },
+upcase_fg   = "#A0BBA0",
+upcase_bg   = nil,
+upcase_opt = { bold = True },
+numbers_fg   = "#50FF30",
+numbers_bg   = nil,
+numbers_opt = {  },
+operators_fg   = "#90FF80",
+operators_bg   = nil,
+operators_opt = {  },
+special_chars_fg   = "#A0BBA0",
+special_chars_bg   = nil,
+special_chars_opt = {  },
+string_fg   = "#50FF30",
+string_bg   = nil,
+string_opt = {  },
+comment_fg   = "#2090F0",
+comment_bg   = nil,
+comment_opt = {  },
+preproc_fg   = "#C60606",
+preproc_bg   = nil,
+preproc_opt = {  },
+special_fg   = "#50FF30",
+special_bg   = nil,
+special_opt = {  },
+pair_fg   = "#C60606",
+pair_bg   = nil,
+pair_opt = {  },
+found_fg   = nil,
+found_bg   = "#145226",
+found_opt = {  }
+
+
+},
+
 dimension = {
 -- UI
 ui_bg = "#080808",
@@ -1870,7 +1940,7 @@ logical_keywords_bg   = nil,
 logical_keywords_opt = {  },
 functions_fg   = "#90B080",
 functions_bg   = nil,
-functions_opt = {  },
+functions_opt = { bold=true },
 upcase_fg   = "#A0D0A0",
 upcase_bg   = nil,
 upcase_opt = { bold = True },
@@ -1889,10 +1959,10 @@ string_opt = {  },
 comment_fg   = "#2090F0",
 comment_bg   = nil,
 comment_opt = {  },
-preproc_fg   = "#C60606",
+preproc_fg   = "#50FF30",
 preproc_bg   = nil,
 preproc_opt = {  },
-special_fg   = "#C60606",
+special_fg   = "#90B080",
 special_bg   = nil,
 special_opt = {  },
 pair_fg   = "#C60606",
@@ -1902,8 +1972,10 @@ found_fg   = nil,
 found_bg   = "#145226",
 found_opt = {  }
 
-
 },
+
+
+
 become = {
 -- UI
 ui_bg = "#050505",

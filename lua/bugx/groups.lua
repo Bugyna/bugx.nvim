@@ -72,6 +72,12 @@ M.setup = function(theme)
 		    unpack(colors.numbers_opt)
 		  },
 
+		  Upcase = {
+		    fg =   colors.upcase_fg,
+		    bg =   colors.upcase_bg,
+		    unpack(colors.upcase_opt)
+		  },
+
 		  Number = {
 		    fg =   colors.numbers_fg,
 		    bg =   colors.numbers_bg,
@@ -96,11 +102,11 @@ M.setup = function(theme)
 		    unpack(colors.type_opt)
 		  },
 
-		  Type = {
-		    fg =   colors.special_fg,
-		    bg =   colors.special_bg,
-		    unpack(colors.special_opt)
-		  },
+		  -- Type = {
+		  --   fg =   colors.special_fg,
+		  --   bg =   colors.special_bg,
+		  --   unpack(colors.special_opt)
+		  -- },
 
 		  StorageClass = {
 		    fg =   colors.special_fg,
@@ -124,6 +130,12 @@ M.setup = function(theme)
 		    fg =   colors.keywords_fg,
 		    bg =   colors.keywords_bg,
 		    unpack(colors.keywords_opt)
+		  }, 
+
+		  Function = {
+		    fg =   colors.functions_fg,
+		    bg =   colors.functions_bg,
+		    unpack(colors.functions_opt)
 		  }, 
 
 		  Repeat = {
@@ -168,11 +180,11 @@ M.setup = function(theme)
 		    unpack(colors.preproc_opt)
 		},
 
-		  PreProc = {
-		    fg =   colors.special_fg,
-		    bg =   colors.special_bg,
-		    unpack(colors.special_opt)
-		  },
+	  PreProc = {
+		 fg =   colors.special_fg,
+		 bg =   colors.special_bg,
+		 unpack(colors.special_opt)
+	  },
 
 		Delimiter = {
 			fg =   colors.special_chars_fg,
@@ -192,23 +204,23 @@ M.setup = function(theme)
 			unpack(colors.functions_opt)
 		},
 
-		  functions = {
-		      fg =   colors.functions_fg,
-		      bg =   colors.functions_bg,
-		      unpack(colors.functions_opt)
-		    }, 
+		functions = {
+			fg =   colors.functions_fg,
+			bg =   colors.functions_bg,
+			unpack(colors.functions_opt)
+		}, 
 
-		  Operator = {
-		      fg =   colors.operators_fg,
-		      bg =   colors.operators_bg,
-		      unpack(colors.operators_opt)
-		    }, 
+		Operator = {
+			fg =   colors.operators_fg,
+			bg =   colors.operators_bg,
+			unpack(colors.operators_opt)
+		}, 
 
-		  MatchParen = {
-		      fg =   colors.pair_fg,
-		      bg =   colors.pair_bg,
-		      unpack(colors.pair_opt)
-		    }, 
+		MatchParen = {
+			fg =   colors.pair_fg,
+			bg =   colors.pair_bg,
+			unpack(colors.pair_opt)
+		}, 
 
 
 		Error = {
@@ -229,7 +241,19 @@ M.setup = function(theme)
 		    unpack(colors.keywords_opt)
 		},
 
-		cParen = {
+		Paren = {
+			fg =   colors.special_chars_fg,
+			bg =   colors.special_chars_bg,
+			unpack(colors.special_chars_opt)
+		},
+
+		Bracket = {
+			fg =   colors.special_chars_fg,
+			bg =   colors.special_chars_bg,
+			unpack(colors.special_chars_opt)
+		},
+
+		cParenGroup = {
 			fg =   colors.special_chars_fg,
 			bg =   colors.special_chars_bg,
 			unpack(colors.special_chars_opt)
@@ -240,6 +264,30 @@ M.setup = function(theme)
 			bg =   colors.special_chars_bg,
 			unpack(colors.special_chars_opt)
 		},
+
+		cCppParen = {
+			fg =   colors.special_chars_fg,
+			bg =   colors.special_chars_bg,
+			unpack(colors.special_chars_opt)
+		},
+
+		cCppBracket = {
+			fg =   colors.special_chars_fg,
+			bg =   colors.special_chars_bg,
+			unpack(colors.special_chars_opt)
+		},
+
+		-- cCustomFunc = {
+		-- 	fg =   colors.functions_fg,
+		-- 	bg =   colors.functions_bg,
+		-- 	unpack(colors.functions_opt)
+		-- },
+		--
+		-- cCustomClass = {
+		-- 	fg =   colors.functions_fg,
+		-- 	bg =   colors.functions_bg,
+		-- 	unpack(colors.functions_opt)
+		-- },
 
 		hsDelimiter = {
 			fg =   colors.special_fg,
